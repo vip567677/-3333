@@ -1,0 +1,8 @@
+{
+  "name": "Remix LifePath Simulator",
+  "description": "Make life-altering choices, pursue careers, and navigate relationships in this immersive text-based life simulation game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
